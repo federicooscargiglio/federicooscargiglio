@@ -1,61 +1,41 @@
-## Hi, I'm Federico Giglio
+## Hola, soy Federico Giglio
 
-Data analyst focused on turning messy data into clear decisions.
-I automate the repeatable, document everything, and keep pipelines reproducible.
+Fundador de **Insights Ops**, consultora de datos para operaciones logísticas. Medimos para ver por dónde empezar, con los datos que la empresa ya tiene.
 
-Currently seeking my first formal role in data analytics or BI.
-
----
-
-### Tech stack
-
-**Languages & tools**
-- Python (pandas, scikit-learn, matplotlib)
-- SQL (MySQL)
-- Power BI
-
-**Areas**
-- Machine learning · NLP · Business Intelligence
-- ETL pipelines · Dashboard design · Data storytelling
+*Cada operación esconde una idea. Nosotros la encendemos.*
 
 ---
 
-### Featured projects
+### Qué hacemos
 
-| Project | Description | Stack |
-|---|---|---|
-| [ProyectoFinalUTN](https://github.com/federicooscargiglio/ProyectoFinalUTN) | Customer churn prediction — UTN Data Science final project | Python · scikit-learn |
-| [powerbi-analisis-utilidad-margenes-appol](https://github.com/federicooscargiglio/powerbi-analisis-utilidad-margenes-appol) | Sales & margin BI dashboard 2019–2021 | Power BI |
-| [marketing-analytics](https://github.com/federicooscargiglio/marketing-analytics) | End-to-end ETL + multi-channel campaign dashboard (ROAS, lead funnel) | Python · Power BI |
-| [SistemaHospitalarioSQL-OscarGiglioFederico](https://github.com/federicooscargiglio/SistemaHospitalarioSQL-OscarGiglioFederico) | Hospital management system — logical design, DER, scripts | SQL |
-| [indice-vulnerabilidad-educativa-argentina](https://github.com/federicooscargiglio/indice-vulnerabilidad-educativa-argentina) | Educational vulnerability index by segment — Argentina | Python · pandas · scikit-learn |
+Informes de gestión mensuales, con un tablero que el cliente se queda, a partir de los datos que la operación ya genera y con apoyo de inteligencia artificial.
 
----
+### Trabajo de Insights Ops
 
-### Background
+[rutas-ultima-milla](https://github.com/federicooscargiglio/rutas-ultima-milla): análisis de rutas de última milla (Fase 1, repositorio público).
 
-- Diplomado en Ciencias de Datos — UTN
-- Operations experience at Amazon (Dispatcher) — workforce planning, SLA monitoring, KPI reporting
-- Languages: Spanish (native) · English (B2+) · Italian (B2+)
+Caso sintético de rutas: informe, tablero e imágenes con datos sintéticos, rotulado como ejemplo ilustrativo (repositorio privado).
 
----
+### Herramientas
 
-### Connect
+Python (pandas, scikit-learn, matplotlib) · SQL · DuckDB · Power BI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Federico_Giglio-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/federico-oscar-giglio)
+### Proyectos anteriores
 
+[ProyectoFinalUTN](https://github.com/federicooscargiglio/ProyectoFinalUTN): predicción de abandono de clientes (Python, scikit-learn).
 
-<!--
-**federicooscargiglio/federicooscargiglio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[powerbi-analisis-utilidad-margenes-appol](https://github.com/federicooscargiglio/powerbi-analisis-utilidad-margenes-appol): tablero de ventas y márgenes 2019-2021 (Power BI).
 
-Here are some ideas to get you started:
+[marketing-analytics](https://github.com/federicooscargiglio/marketing-analytics): ETL y tablero de campañas multicanal (Python, Power BI).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[SistemaHospitalarioSQL-OscarGiglioFederico](https://github.com/federicooscargiglio/SistemaHospitalarioSQL-OscarGiglioFederico): diseño lógico, DER y scripts SQL de un sistema hospitalario.
+
+[indice-vulnerabilidad-educativa-argentina](https://github.com/federicooscargiglio/indice-vulnerabilidad-educativa-argentina): índice de vulnerabilidad educativa por segmento (Python, pandas, scikit-learn).
+
+### Trayectoria
+
+Diplomado en Ciencias de Datos (UTN). Trabajé adentro de una operación logística real, primero como courier y después como dispatcher. Idiomas: español (nativo), inglés (B2+), italiano (B2+).
+
+### Contacto
+
+[LinkedIn](https://www.linkedin.com/in/federico-oscar-giglio)
